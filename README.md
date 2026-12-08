@@ -1,5 +1,13 @@
 # involuting
 
+<p align="center">
+  <strong>Java Developer • Backend Systems • Minecraft Network Development</strong>
+</p>
+
+<p align="center">
+  Adelaide, South Australia
+</p>
+
 ---
 
 ## About Me
@@ -29,7 +37,7 @@ I place a strong emphasis on clean code, efficient data handling, and creating s
 
 - **LuxMC** — Lead Developer
 - **ArchMC** — Developer · 3 months
-- **StewPvP** — Developer · stew\.gg · 2 months
+- **StewPvP** — Developer · [stew.gg](https://stew.gg) · 2 months
 - **Spark Studios** — Freelance Developer · 2026
 - **Seluna** — Minecraft Network Development · 1.8
 
@@ -104,8 +112,10 @@ Features include custom scenarios, arena management, statistics, player progress
 
 ### Languages
 
-- Java 
-- Lua
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="45" alt="Java"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/lua/lua-original.svg" width="45" alt="Lua"/>
+</p>
 
 ### Frameworks & APIs
 
@@ -140,13 +150,18 @@ Features include custom scenarios, arena management, statistics, player progress
 
 ## GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=involuting&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=involuting\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="170" alt="GitHub Statistics"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=involuting&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=involuting\&layout=compact\&theme=tokyonight\&hide_border=true)" height="170" alt="Most Used Languages"/> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=involuting&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub Statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=involuting&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Most Used Languages"/>
+</p>
 
 ---
 
 ## Contribution Graph
 
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=involuting&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=involuting\&theme=tokyo-night\&hide_border=true)" alt="GitHub Contribution Graph"/> \</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=involuting&theme=tokyo-night&hide_border=true" alt="GitHub Contribution Graph"/>
+</p>
 
 ---
 
@@ -168,8 +183,8 @@ My goal is to develop systems that are not only functional, but built with long-
 
 ## Contact
 
-\<p align="center">
-&#x20; \<a href="[https://discord.com/users/1538708268330000434](https://discord.com/users/1538708268330000434)">
-&#x20;   \<img src="[https://img.shields.io/badge/Discord-Contact-5865F2?style=for-the-badge&logo=discord&logoColor=white](https://img.shields.io/badge/Discord-Contact-5865F2?style=for-the-badge\&logo=discord\&logoColor=white)" alt="Discord"/>
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://discord.com/users/1538708268330000434">
+    <img src="https://img.shields.io/badge/Discord-Contact-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Contact me on Discord"/>
+  </a>
+</p>
