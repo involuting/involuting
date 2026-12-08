@@ -1,8 +1,6 @@
 # involuting
 
-\<p align="center">
-&#x20; \<strong>Java Developer • Backend Systems • Minecraft Network Development\</strong>
-\</p>
+
 
 \<p align="center">
 &#x20; Adelaide, South Australia
