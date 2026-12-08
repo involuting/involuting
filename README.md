@@ -104,10 +104,8 @@ Features include custom scenarios, arena management, statistics, player progress
 
 ### Languages
 
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg)" width="45" alt="Java"/>
-&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/lua/lua-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/lua/lua-original.svg)" width="45" alt="Lua"/>
-\</p>
+- Java 
+- Lua
 
 ### Frameworks & APIs
 
