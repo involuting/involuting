@@ -1,11 +1,5 @@
 # involuting
 
-
-
-\<p align="center">
-&#x20; Adelaide, South Australia
-\</p>
-
 ---
 
 ## About Me
