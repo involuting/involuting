@@ -1,92 +1,127 @@
-<h1 align="center">involuting</h1>
+# involuting
 
-<p align="center">
-Java Developer • Backend Systems • Minecraft Development
-</p>
+\<p align="center">
+&#x20; \<strong>Java Developer • Backend Systems • Minecraft Network Development\</strong>
+\</p>
 
-<p align="center">
-📍 Adelaide, South Australia
-</p>
+\<p align="center">
+&#x20; Adelaide, South Australia
+\</p>
 
 ---
 
-## 💡 About Me
+## About Me
 
-I'm a software developer focused on building **clean, scalable, and high-performance backend systems**.
+I'm a Java developer focused on building **scalable, maintainable, and high-performance software**.
 
-My primary focus is Java development, with experience designing gameplay mechanics, networking systems, data services, and server architecture for Minecraft. I enjoy solving complex technical problems while keeping codebases maintainable, modular, and easy to extend.
+My work primarily revolves around Minecraft network development, backend architecture, and server infrastructure. I enjoy designing complex systems, developing custom APIs, and building modular solutions that can support large-scale environments.
 
-### Areas of Interest
+I place a strong emphasis on clean code, efficient data handling, and creating systems that are easy to maintain and extend.
 
-- Backend Architecture
+### Areas of Focus
+
+- Backend Architecture & System Design
+- Minecraft Network Development
 - Performance Optimization
-- Minecraft Plugin Development
-- PvP and Gameplay Systems
-- API Design
-- Database Integration
-- Clean Code and System Design
+- Custom APIs & Frameworks
+- Database Architecture
+- Networking & Distributed Systems
+- Competitive PvP Systems
+- Modular Plugin Development
 
 ---
 
-## 💼 Experience
+## Experience
 
-### Current Teams / Servers
+### Development Experience
 
-- seluna.gg (1.8 Network)
+- **LuxMC** — Lead Developer
+- **ArchMC** — Developer · 3 months
+- **StewPvP** — Developer · stew\.gg · 2 months
+- **Spark Studios** — Freelance Developer · 2026
+- **Seluna** — Minecraft Network Development · 1.8
 
-### Previous Experience
+### Current Development
 
-- **ArchMC** — Developer *(3 months)*
-- **StewPvP** — Developer *(stew.gg, 2 months)*
-- **Spark Studios** — Freelance Developer *(2026)*
-- **LuxMC** - Lead Developer 
+Currently developing infrastructure and gameplay systems for **Zerith**, a Minecraft network focused on building a modern, modular foundation for competitive and casual gamemodes.
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### KitPvP *(Private)*
+### Zerith Network Infrastructure *(Private)*
 
-A modern KitPvP core built around scalable backend architecture, modular systems, and high-performance gameplay.
+A collection of custom systems designed to support a modern Minecraft network.
 
-Features include kits and abilities, progression, duels, matchmaking, parties, clans, events, tournaments, shops, auctions, crates, and competitive leaderboards.
+Development includes network infrastructure, player data management, punishment systems, matchmaking, queue management, and modular gameplay architecture.
 
-### Practice *(Private)*
+### KitPvP Core *(Private)*
 
-A competitive Practice core featuring ranked and unranked matchmaking, configurable kits, arena management, player duels, parties, and modular match systems.
+A custom KitPvP core designed around modular gameplay systems and scalable backend architecture.
+
+Features include:
+
+- Custom kits and abilities
+- Progression and statistics
+- Duels and matchmaking
+- Parties and clans
+- Events and tournaments
+- Shops, auctions, and crates
+- Competitive leaderboards
+
+### Practice Core *(Private)*
+
+A competitive Practice core built around configurable matches, ranked matchmaking, and modular arena management.
+
+Features include:
+
+- Ranked and unranked matchmaking
+- Custom kits and loadouts
+- Duel and party systems
+- Arena management
+- Match lifecycle architecture
+- Competitive statistics
 
 ### Block Hunt *(Public)*
 
-A modern Prop Hunt and Block Hunt implementation for PaperMC, featuring packet-based rendering, custom disguise mechanics, configurable gameplay, and clean architecture.
+A modern Prop Hunt and Block Hunt implementation for PaperMC.
+
+Features include packet-based rendering, custom disguise mechanics, configurable gameplay, and modular game systems.
 
 ### Capture the Flag *(In Development)*
 
-A modern Capture the Flag implementation for Paper and Spigot, featuring team-based gameplay, configurable arenas, match management, scoring, and modular mechanics.
+A team-based Capture the Flag implementation for Paper and Spigot.
+
+Features include configurable arenas, team management, scoring systems, match handling, and modular gameplay mechanics.
 
 ### Arcade *(In Development)*
 
-A modular arcade platform designed to support multiple replayable minigames through shared matchmaking, arena, team, and game lifecycle systems.
+A modular minigame platform designed to support multiple gamemodes through shared infrastructure.
 
-### UHC Meetup *(In Development • Public)*
+The architecture focuses on reusable matchmaking, arena management, team systems, and game lifecycle handling.
 
-A modern recreation of UHC Meetup featuring fast-paced matches, configurable scenarios, arena management, custom kits, statistics, and additional gameplay systems.
+### UHC Meetup *(Public · In Development)*
+
+A modern UHC Meetup implementation featuring fast-paced matches and configurable gameplay.
+
+Features include custom scenarios, arena management, statistics, player progression, and additional gameplay systems.
 
 ---
 
-## 🛠 Tech Stack
+## Technology Stack
 
 ### Languages
 
-<p>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="48" alt="Java"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/lua/lua-original.svg" width="48" alt="Lua"/>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg)" width="45" alt="Java"/>
+&#x20; \<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/lua/lua-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/lua/lua-original.svg)" width="45" alt="Lua"/>
+\</p>
 
-### Frameworks and APIs
+### Frameworks & APIs
 
-- Paper API
-- Spigot API
-- Bukkit API
+- Paper
+- Spigot
+- Bukkit
 - Adventure
 - ProtocolLib
 - WorldEdit
@@ -94,7 +129,7 @@ A modern recreation of UHC Meetup featuring fast-paced matches, configurable sce
 - Vault
 - LuckPerms
 
-### Databases and Infrastructure
+### Databases & Infrastructure
 
 - MongoDB
 - MySQL
@@ -104,6 +139,7 @@ A modern recreation of UHC Meetup featuring fast-paced matches, configurable sce
 
 ### Development Tools
 
+- Java 8 – Java 21+
 - Maven
 - Gradle
 - Git
@@ -112,45 +148,38 @@ A modern recreation of UHC Meetup featuring fast-paced matches, configurable sce
 
 ---
 
-## 📈 GitHub Statistics
+## GitHub Statistics
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=involuting&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub Statistics"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=involuting&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Most Used Languages"/>
-</p>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=involuting&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=involuting\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="170" alt="GitHub Statistics"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=involuting&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=involuting\&layout=compact\&theme=tokyonight\&hide_border=true)" height="170" alt="Most Used Languages"/> \</p>
 
 ---
 
-## 📊 Contribution Graph
+## Contribution Graph
 
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=involuting&theme=tokyo-night&hide_border=true" alt="GitHub Contribution Graph"/>
-</p>
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=involuting&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=involuting\&theme=tokyo-night\&hide_border=true)" alt="GitHub Contribution Graph"/> \</p>
 
 ---
 
-## ⚙️ Development Philosophy
+## Development Philosophy
 
-> **Good software isn't just functional—it should be maintainable, scalable, and built to last.**
+> Software should be built with the same attention to detail as the systems it is designed to support.
 
-I value:
+I believe good software should be:
 
-- Clean Architecture
-- Maintainable Code
-- Performance-First Development
-- Modular Design
-- Readable APIs
-- Long-Term Scalability
+- **Maintainable** — Easy to understand and extend
+- **Scalable** — Designed to support future growth
+- **Efficient** — Built with performance in mind
+- **Modular** — Separated into clear, reusable components
+- **Reliable** — Consistent and dependable in production
 
-I aim to build software that other developers can easily understand, extend, and maintain.
+My goal is to develop systems that are not only functional, but built with long-term maintainability and scalability in mind.
 
 ---
 
-## 📫 Contact
+## Contact
 
-<p align="center">
-<a href="https://discord.com/users/1538708268330000434">
-<img src="https://img.shields.io/badge/Discord-Contact-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Contact me on Discord"/>
-</a>
-</p>
+\<p align="center">
+&#x20; \<a href="[https://discord.com/users/1538708268330000434](https://discord.com/users/1538708268330000434)">
+&#x20;   \<img src="[https://img.shields.io/badge/Discord-Contact-5865F2?style=for-the-badge&logo=discord&logoColor=white](https://img.shields.io/badge/Discord-Contact-5865F2?style=for-the-badge\&logo=discord\&logoColor=white)" alt="Discord"/>
+&#x20; \</a>
+\</p>
